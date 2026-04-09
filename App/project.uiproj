@@ -1,0 +1,9 @@
+{
+  "Name": "App",
+  "ProjectType": "WebApp",
+  "MainFile": "Main.xaml",
+  "WebAppSettings": {
+    "AppId": "ID5832a54ea0a740d6b1161ac2984c307e",
+    "IsCoreProject": true
+  }
+}

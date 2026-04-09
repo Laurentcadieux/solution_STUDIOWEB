@@ -1,0 +1,15 @@
+{
+  "SolutionId": "9ff014fe-b894-4c8f-8ca1-91536561dc2e",
+  "Projects": [
+    {
+      "Id": "9b768296-bb7f-4c61-912b-1d66fd31dc80",
+      "Type": "Agent",
+      "ProjectRelativePath": "Agent/project.uiproj"
+    },
+    {
+      "Id": "86cd6285-a2f6-435a-89eb-a117e534c688",
+      "Type": "Process",
+      "ProjectRelativePath": "App/project.uiproj"
+    }
+  ]
+}

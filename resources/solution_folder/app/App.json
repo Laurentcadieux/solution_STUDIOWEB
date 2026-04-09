@@ -1,0 +1,43 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "App",
+    "kind": "app",
+    "apiVersion": "apps.uipath.com/v1",
+    "projectKey": "86cd6285-a2f6-435a-89eb-a117e534c688",
+    "isOverridable": true,
+    "dependencies": [
+      {
+        "name": "App",
+        "kind": "appVersion"
+      },
+      {
+        "name": "App",
+        "kind": "process"
+      }
+    ],
+    "runtimeDependencies": [],
+    "files": [],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "name": "App",
+      "description": null,
+      "type": "Regular",
+      "version": null,
+      "appSystemName": null,
+      "appVersionRef": {
+        "key": "8242ef01-d5fb-4585-a4d3-1d688a928f0f"
+      },
+      "codeBehindProcess": {
+        "key": "6b4bbd35-4b84-475b-986a-ad8404e652ff"
+      },
+      "actionSchema": null
+    },
+    "locks": [],
+    "key": "9ade7742-1659-49dc-a903-61aef00e87c5"
+  }
+}
